@@ -1,0 +1,12 @@
+# Python 3.11 or later.
+# Last tested on Linux with Python 3.12.3: pandas 3.0.6, numpy 2.5.4, scipy 1.18.1, statsmodels 0.15.0, openpyxl 3.1.5,
+# matplotlib 3.11.2, reportlab 5.0.1, pypdf 6.17.0, pytest 9.2.0. Not yet tested on Windows.
+pandas
+numpy
+scipy
+statsmodels
+openpyxl
+matplotlib
+reportlab
+pypdf
+pytest

@@ -1,0 +1,29 @@
+meeting_date,cbr_after_pct,change_bp,decision,evidence_source,evidence_type,day_confirmed
+2022-01-01,7.0,0,starting_level,https://www.centralbank.go.ke/uploads/monetary_policy_reports/628277515_29th%20Monetary%20Policy%20Committee%20Report.pdf,primary,level only: CBR 7.00 until May 2022 (29th MPC Report: raised from 7.00 to 7.50 in May 2022)
+2022-05-30,7.5,50,raise,https://centralbank.go.ke/2022/05/30/mpc-raises-cbr-to-7-50-percent,primary,yes
+2022-09-29,8.25,75,raise,https://www.centralbank.go.ke/uploads/mpc_press_release/936946318_MPC%20Press%20Release%20-%20Meeting%20of%20September%2029%202022.pdf,primary,yes
+2022-11-23,8.75,50,raise,https://centralbank.go.ke/wp-content/uploads/documents/1951839151_Weekly-CBK-Bulletin-November-25-2022.pdf,primary,yes
+2023-01-30,8.75,0,hold,https://www.centralbank.go.ke/uploads/monetary_policy_reports/548968133_30th%20Monetary%20Policy%20Committee%20Report%2C%20April%202023.pdf,primary,month_only
+2023-03-29,9.5,75,raise,https://centralbank.go.ke/2023/03/29/mpc-raises-cbr-to-9-50-percent,primary,yes
+2023-05-29,9.5,0,hold,https://www.centralbank.go.ke/?p=9555,primary,yes
+2023-06-26,10.5,100,raise,https://www.centralbank.go.ke/2023/06/29/mpc-raises-cbr-to-10-50-percent/,primary,yes
+2023-08-09,10.5,0,hold,https://www.centralbank.go.ke/uploads/mpc_press_release/207307664_MPC%20Press%20Release%20-%20Meeting%20of%20August%209%202023.pdf,primary,yes
+2023-10-03,10.5,0,hold,https://www.centralbank.go.ke/uploads/mpc_press_release/132632227_MPC Press Release - Meeting of October 3 2023.pdf,primary,yes
+2023-12-05,12.5,200,raise,https://www.centralbank.go.ke/uploads/mpc_press_release/2024044271_MPC Press Release - Meeting of December 5 2023.pdf,primary,yes
+2024-02-06,13.0,50,raise,https://www.centralbank.go.ke/search/central%20bank%20rate/page/8/,primary,yes
+2024-04-03,13.0,0,hold,https://www.centralbank.go.ke/search/central%20bank%20rate/page/8/,primary,yes
+2024-06-05,13.0,0,hold,https://centralbank.go.ke/uploads/mpc_press_release/32649240_MPC Press Release - Meeting of June 5 2024.pdf,primary,yes
+2024-08-06,12.75,-25,cut,https://centralbank.go.ke/uploads/mpc_press_release/2095801539_MPC Press Release - Meeting of August 6 2024.pdf,primary,yes
+2024-10-08,12.0,-75,cut,https://centralbank.go.ke/?p=10809,primary,yes
+2024-12-05,11.25,-75,cut,https://www.centralbank.go.ke/?p=10920,primary,yes
+2025-02-05,10.75,-50,cut,https://centralbank.go.ke/?p=10265,primary,yes
+2025-04-08,10.0,-75,cut,https://libraryir.parliament.go.ke/bitstreams/83e89f24-07f8-45ea-a2fe-adf3626788e9/download,primary,month_only; day from https://businessradar.co.ke/?p=16861 (secondary)
+2025-06-10,9.75,-25,cut,https://libraryir.parliament.go.ke/bitstreams/d88a353b-5712-4a13-b7f2-27cd84a1d14b/download,primary,month_only; day from https://businessradar.co.ke/?p=16861 (secondary)
+2025-08-12,9.5,-25,cut,https://www.centralbank.go.ke/uploads/monetary_policy_reports/1738379471_35th MPC Report October 2025 Dec 22 2025.pdf,primary,month_not_stated_in_snippet; day from https://businessradar.co.ke/?p=16861 (secondary)
+2025-10-07,9.25,-25,cut,https://www.centralbank.go.ke/uploads/monetary_policy_reports/1738379471_35th MPC Report October 2025 Dec 22 2025.pdf,primary,month_only; day from https://businessradar.co.ke/?p=16861 (secondary)
+2025-12-09,9.0,-25,cut,https://www.centralbank.go.ke/uploads/mpc_press_release/1156181278_MPC Press Release - Meeting of December 9 2025.pdf,primary,yes
+2026-02-10,8.75,-25,cut,https://www.centralbank.go.ke/?p=9691,primary,yes
+2026-04-08,8.75,0,hold,https://www.centralbank.go.ke/uploads/mpc_press_release/357899469_MPC%20Press%20Release%20-%20Meeting%20of%20April%208%202026.pdf,primary,yes
+2026-06-09,8.75,0,hold,https://www.centralbank.go.ke/uploads/mpc_press_release/897442093_MPC%20Press%20Release%20-%20Meeting%20of%20June%209%202025.pdf,primary,"yes (file name says 2025; text says meeting held June 9, 2026; also https://www.centralbank.go.ke/2026/06/10/mpc-retains-the-cbr-at-8-75-percent-2/)"
+2026-08-11,8.75,0,hold,https://www.centralbank.go.ke/uploads/mpc_press_release/24069659_MPC%20Press%20Release%20-%20Meeting%20of%20August%2011%2C%202026.pdf,primary,yes
+2026-10-07,8.75,0,hold,https://www.centralbank.go.ke/uploads/presentations/176615266_Monetary%20Policy%20Committee%20Meeting%20Background%20Data%20-%20October%202026.pdf,primary,yes
