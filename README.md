@@ -130,6 +130,10 @@ raw\cbk-fx\102769479_Monthly-Exchange-rate-period-average.csv    exchange rates,
 - Small sample: 45 months and 14 rate-changing decisions in one rising and one falling cycle. Intervals are approximate. The credit-growth and inflation estimates are the weakest.
 - Lending rate and inflation run to October 2026; credit growth to September 2026.
 
+## Licence
+
+The code is released under the MIT licence (see LICENSE). The two files in data-sample\ hold values derived from CBK and KNBS publications and stay subject to their publishers' terms; see SOURCES.md.
+
 ## Contact
 
 Questions or corrections are welcome: muhinja2002@gmail.com
